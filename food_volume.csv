@@ -1,0 +1,365 @@
+food_group,sub,unit,year,volume
+Foods,Live meat animals,"1,000 head",2024,8802.4
+Foods,Meats,"1,000 mt",2024,2531.3
+Foods,Fish and shellfish,"1,000 mt",2024,2861.5
+Foods,Dairy,"1,000 mt",2024,505.1
+Foods,Vegetables,"1,000 mt",2024,13819.6
+Foods,Fruits,"1,000 mt",2024,15438.5
+Foods,Nuts,"1,000 mt",2024,579.8
+Foods,"Coffee, tea, and spices","1,000 mt",2024,2297.2
+Foods,Grains,"1,000 mt",2024,12888.9
+Foods,Vegetable oils,"1,000 mt",2024,8482.8
+Foods,Sugar and candy,"1,000 mt",2024,5229.0
+Foods,Cocoa and chocolate,"1,000 mt",2024,1264.9
+Foods,Other edible products,"1,000 mt",2024,4145.5
+Foods,Beverages,"1,000 litpf",2024,10485.7
+Foods,Live meat animals,"1,000 head",2023,8744.7
+Foods,Meats,"1,000 mt",2023,2156.7
+Foods,Fish and shellfish,"1,000 mt",2023,2820.0
+Foods,Dairy,"1,000 mt",2023,416.8
+Foods,Vegetables,"1,000 mt",2023,13831.3
+Foods,Fruits,"1,000 mt",2023,15206.9
+Foods,Nuts,"1,000 mt",2023,517.1
+Foods,"Coffee, tea, and spices","1,000 mt",2023,2129.9
+Foods,Grains,"1,000 mt",2023,13275.4
+Foods,Vegetable oils,"1,000 mt",2023,8013.1
+Foods,Sugar and candy,"1,000 mt",2023,4744.0
+Foods,Cocoa and chocolate,"1,000 mt",2023,1338.9
+Foods,Other edible products,"1,000 mt",2023,3732.2
+Foods,Beverages,"1,000 litpf",2023,9503.0
+Foods,Live meat animals,"1,000 head",2022,8134.9
+Foods,Meats,"1,000 mt",2022,2201.7
+Foods,Fish and shellfish,"1,000 mt",2022,3086.4
+Foods,Dairy,"1,000 mt",2022,401.1
+Foods,Vegetables,"1,000 mt",2022,13691.2
+Foods,Fruits,"1,000 mt",2022,15144.7
+Foods,Nuts,"1,000 mt",2022,550.2
+Foods,"Coffee, tea, and spices","1,000 mt",2022,2413.7
+Foods,Grains,"1,000 mt",2022,12117.3
+Foods,Vegetable oils,"1,000 mt",2022,7265.1
+Foods,Sugar and candy,"1,000 mt",2022,4868.9
+Foods,Cocoa and chocolate,"1,000 mt",2022,1513.2
+Foods,Other edible products,"1,000 mt",2022,3582.8
+Foods,Beverages,"1,000 litpf",2022,9755.0
+Foods,Live meat animals,"1,000 head",2021,8440.9
+Foods,Meats,"1,000 mt",2021,2076.9
+Foods,Fish and shellfish,"1,000 mt",2021,3051.1
+Foods,Dairy,"1,000 mt",2021,370.8
+Foods,Vegetables,"1,000 mt",2021,13318.1
+Foods,Fruits,"1,000 mt",2021,14753.6
+Foods,Nuts,"1,000 mt",2021,589.2
+Foods,"Coffee, tea, and spices","1,000 mt",2021,2344.6
+Foods,Grains,"1,000 mt",2021,10850.8
+Foods,Vegetable oils,"1,000 mt",2021,6720.6
+Foods,Sugar and candy,"1,000 mt",2021,4504.9
+Foods,Cocoa and chocolate,"1,000 mt",2021,1532.5
+Foods,Other edible products,"1,000 mt",2021,3035.5
+Foods,Beverages,"1,000 litpf",2021,9925.6
+Foods,Live meat animals,"1,000 head",2020,7397.3
+Foods,Meats,"1,000 mt",2020,1886.9
+Foods,Fish and shellfish,"1,000 mt",2020,2729.3
+Foods,Dairy,"1,000 mt",2020,368.4
+Foods,Vegetables,"1,000 mt",2020,12257.7
+Foods,Fruits,"1,000 mt",2020,14183.1
+Foods,Nuts,"1,000 mt",2020,513.8
+Foods,"Coffee, tea, and spices","1,000 mt",2020,2254.6
+Foods,Grains,"1,000 mt",2020,11355.4
+Foods,Vegetable oils,"1,000 mt",2020,6221.6
+Foods,Sugar and candy,"1,000 mt",2020,4919.9
+Foods,Cocoa and chocolate,"1,000 mt",2020,1391.9
+Foods,Other edible products,"1,000 mt",2020,2652.4
+Foods,Beverages,"1,000 litpf",2020,8987.8
+Foods,Live meat animals,"1,000 head",2019,7139.2
+Foods,Meats,"1,000 mt",2019,1795.5
+Foods,Fish and shellfish,"1,000 mt",2019,2648.9
+Foods,Dairy,"1,000 mt",2019,384.2
+Foods,Vegetables,"1,000 mt",2019,11743.6
+Foods,Fruits,"1,000 mt",2019,13900.7
+Foods,Nuts,"1,000 mt",2019,534.3
+Foods,"Coffee, tea, and spices","1,000 mt",2019,2371.9
+Foods,Grains,"1,000 mt",2019,11076.5
+Foods,Vegetable oils,"1,000 mt",2019,6151.5
+Foods,Sugar and candy,"1,000 mt",2019,4271.9
+Foods,Cocoa and chocolate,"1,000 mt",2019,1393.9
+Foods,Other edible products,"1,000 mt",2019,2406.1
+Foods,Beverages,"1,000 litpf",2019,8487.3
+Foods,Live meat animals,"1,000 head",2018,7124.5
+Foods,Meats,"1,000 mt",2018,1821.2
+Foods,Fish and shellfish,"1,000 mt",2018,2718.8
+Foods,Dairy,"1,000 mt",2018,364.0
+Foods,Vegetables,"1,000 mt",2018,11645.6
+Foods,Fruits,"1,000 mt",2018,14065.3
+Foods,Nuts,"1,000 mt",2018,553.8
+Foods,"Coffee, tea, and spices","1,000 mt",2018,2236.8
+Foods,Grains,"1,000 mt",2018,11810.7
+Foods,Vegetable oils,"1,000 mt",2018,6284.5
+Foods,Sugar and candy,"1,000 mt",2018,4147.3
+Foods,Cocoa and chocolate,"1,000 mt",2018,1372.8
+Foods,Other edible products,"1,000 mt",2018,2385.8
+Foods,Beverages,"1,000 litpf",2018,8241.1
+Foods,Live meat animals,"1,000 head",2017,7363.3
+Foods,Meats,"1,000 mt",2017,1847.8
+Foods,Fish and shellfish,"1,000 mt",2017,2621.8
+Foods,Dairy,"1,000 mt",2017,367.0
+Foods,Vegetables,"1,000 mt",2017,11053.6
+Foods,Fruits,"1,000 mt",2017,13624.4
+Foods,Nuts,"1,000 mt",2017,544.8
+Foods,"Coffee, tea, and spices","1,000 mt",2017,2276.2
+Foods,Grains,"1,000 mt",2017,11505.7
+Foods,Vegetable oils,"1,000 mt",2017,6401.9
+Foods,Sugar and candy,"1,000 mt",2017,4076.9
+Foods,Cocoa and chocolate,"1,000 mt",2017,1453.7
+Foods,Other edible products,"1,000 mt",2017,2216.5
+Foods,Beverages,"1,000 litpf",2017,8173.9
+Foods,Live meat animals,"1,000 head",2016,7336.2
+Foods,Meats,"1,000 mt",2016,1824.8
+Foods,Fish and shellfish,"1,000 mt",2016,2553.5
+Foods,Dairy,"1,000 mt",2016,385.2
+Foods,Vegetables,"1,000 mt",2016,10573.1
+Foods,Fruits,"1,000 mt",2016,13269.2
+Foods,Nuts,"1,000 mt",2016,514.1
+Foods,"Coffee, tea, and spices","1,000 mt",2016,2235.8
+Foods,Grains,"1,000 mt",2016,10671.4
+Foods,Vegetable oils,"1,000 mt",2016,6199.9
+Foods,Sugar and candy,"1,000 mt",2016,4333.6
+Foods,Cocoa and chocolate,"1,000 mt",2016,1365.8
+Foods,Other edible products,"1,000 mt",2016,2010.5
+Foods,Beverages,"1,000 litpf",2016,7762.9
+Foods,Live meat animals,"1,000 head",2015,7661.2
+Foods,Meats,"1,000 mt",2015,1942.8
+Foods,Fish and shellfish,"1,000 mt",2015,2496.3
+Foods,Dairy,"1,000 mt",2015,354.9
+Foods,Vegetables,"1,000 mt",2015,9717.4
+Foods,Fruits,"1,000 mt",2015,12884.0
+Foods,Nuts,"1,000 mt",2015,507.3
+Foods,"Coffee, tea, and spices","1,000 mt",2015,2161.0
+Foods,Grains,"1,000 mt",2015,10682.8
+Foods,Vegetable oils,"1,000 mt",2015,6019.8
+Foods,Sugar and candy,"1,000 mt",2015,4414.4
+Foods,Cocoa and chocolate,"1,000 mt",2015,1336.7
+Foods,Other edible products,"1,000 mt",2015,1971.9
+Foods,Beverages,"1,000 litpf",2015,7232.6
+Foods,Live meat animals,"1,000 head",2014,7232.6
+Foods,Meats,"1,000 mt",2014,1720.2
+Foods,Fish and shellfish,"1,000 mt",2014,2450.0
+Foods,Dairy,"1,000 mt",2014,295.9
+Foods,Vegetables,"1,000 mt",2014,9560.5
+Foods,Fruits,"1,000 mt",2014,12175.5
+Foods,Nuts,"1,000 mt",2014,472.7
+Foods,"Coffee, tea, and spices","1,000 mt",2014,2112.4
+Foods,Grains,"1,000 mt",2014,11077.7
+Foods,Vegetable oils,"1,000 mt",2014,7509.7
+Foods,Sugar and candy,"1,000 mt",2014,4232.1
+Foods,Cocoa and chocolate,"1,000 mt",2014,1295.8
+Foods,Other edible products,"1,000 mt",2014,2062.2
+Foods,Beverages,"1,000 litpf",2014,6674.1
+Foods,Live meat animals,"1,000 head",2013,6947.3
+Foods,Meats,"1,000 mt",2013,1400.5
+Foods,Fish and shellfish,"1,000 mt",2013,2378.4
+Foods,Dairy,"1,000 mt",2013,273.2
+Foods,Vegetables,"1,000 mt",2013,8976.3
+Foods,Fruits,"1,000 mt",2013,11849.1
+Foods,Nuts,"1,000 mt",2013,425.8
+Foods,"Coffee, tea, and spices","1,000 mt",2013,2087.0
+Foods,Grains,"1,000 mt",2013,12763.1
+Foods,Vegetable oils,"1,000 mt",2013,6281.0
+Foods,Sugar and candy,"1,000 mt",2013,4018.3
+Foods,Cocoa and chocolate,"1,000 mt",2013,1303.4
+Foods,Other edible products,"1,000 mt",2013,1948.8
+Foods,Beverages,"1,000 litpf",2013,6346.6
+Foods,Live meat animals,"1,000 head",2012,7909.8
+Foods,Meats,"1,000 mt",2012,1336.6
+Foods,Fish and shellfish,"1,000 mt",2012,2361.5
+Foods,Dairy,"1,000 mt",2012,281.7
+Foods,Vegetables,"1,000 mt",2012,8614.3
+Foods,Fruits,"1,000 mt",2012,11047.4
+Foods,Nuts,"1,000 mt",2012,441.2
+Foods,"Coffee, tea, and spices","1,000 mt",2012,2018.8
+Foods,Grains,"1,000 mt",2012,10414.9
+Foods,Vegetable oils,"1,000 mt",2012,5014.8
+Foods,Sugar and candy,"1,000 mt",2012,4091.9
+Foods,Cocoa and chocolate,"1,000 mt",2012,1237.3
+Foods,Other edible products,"1,000 mt",2012,1892.6
+Foods,Beverages,"1,000 litpf",2012,6376.9
+Foods,Live meat animals,"1,000 head",2011,7872.7
+Foods,Meats,"1,000 mt",2011,1270.1
+Foods,Fish and shellfish,"1,000 mt",2011,2345.6
+Foods,Dairy,"1,000 mt",2011,242.7
+Foods,Vegetables,"1,000 mt",2011,8429.5
+Foods,Fruits,"1,000 mt",2011,10384.7
+Foods,Nuts,"1,000 mt",2011,357.6
+Foods,"Coffee, tea, and spices","1,000 mt",2011,2015.0
+Foods,Grains,"1,000 mt",2011,8368.1
+Foods,Vegetable oils,"1,000 mt",2011,5232.1
+Foods,Sugar and candy,"1,000 mt",2011,4521.3
+Foods,Cocoa and chocolate,"1,000 mt",2011,1312.9
+Foods,Other edible products,"1,000 mt",2011,1840.1
+Foods,Beverages,"1,000 litpf",2011,6014.6
+Foods,Live meat animals,"1,000 head",2010,7997.6
+Foods,Meats,"1,000 mt",2010,1371.5
+Foods,Fish and shellfish,"1,000 mt",2010,2342.0
+Foods,Dairy,"1,000 mt",2010,244.8
+Foods,Vegetables,"1,000 mt",2010,8076.2
+Foods,Fruits,"1,000 mt",2010,10068.2
+Foods,Nuts,"1,000 mt",2010,357.7
+Foods,"Coffee, tea, and spices","1,000 mt",2010,1894.6
+Foods,Grains,"1,000 mt",2010,8447.4
+Foods,Vegetable oils,"1,000 mt",2010,4586.1
+Foods,Sugar and candy,"1,000 mt",2010,3959.3
+Foods,Cocoa and chocolate,"1,000 mt",2010,1222.1
+Foods,Other edible products,"1,000 mt",2010,1653.8
+Foods,Beverages,"1,000 litpf",2010,5789.5
+Foods,Live meat animals,"1,000 head",2009,8350.0
+Foods,Meats,"1,000 mt",2009,1445.4
+Foods,Fish and shellfish,"1,000 mt",2009,2246.8
+Foods,Dairy,"1,000 mt",2009,285.6
+Foods,Vegetables,"1,000 mt",2009,7301.2
+Foods,Fruits,"1,000 mt",2009,9416.9
+Foods,Nuts,"1,000 mt",2009,356.0
+Foods,"Coffee, tea, and spices","1,000 mt",2009,1823.0
+Foods,Grains,"1,000 mt",2009,8655.6
+Foods,Vegetable oils,"1,000 mt",2009,4438.0
+Foods,Sugar and candy,"1,000 mt",2009,3421.1
+Foods,Cocoa and chocolate,"1,000 mt",2009,1169.4
+Foods,Other edible products,"1,000 mt",2009,1509.0
+Foods,Beverages,"1,000 litpf",2009,5576.8
+Foods,Live meat animals,"1,000 head",2008,11558.6
+Foods,Meats,"1,000 mt",2008,1411.4
+Foods,Fish and shellfish,"1,000 mt",2008,2250.4
+Foods,Dairy,"1,000 mt",2008,302.6
+Foods,Vegetables,"1,000 mt",2008,7333.4
+Foods,Fruits,"1,000 mt",2008,9690.8
+Foods,Nuts,"1,000 mt",2008,339.4
+Foods,"Coffee, tea, and spices","1,000 mt",2008,1881.9
+Foods,Grains,"1,000 mt",2008,9644.6
+Foods,Vegetable oils,"1,000 mt",2008,4842.3
+Foods,Sugar and candy,"1,000 mt",2008,3627.7
+Foods,Cocoa and chocolate,"1,000 mt",2008,1113.9
+Foods,Other edible products,"1,000 mt",2008,1695.5
+Foods,Beverages,"1,000 litpf",2008,6043.7
+Foods,Live meat animals,"1,000 head",2007,12419.5
+Foods,Meats,"1,000 mt",2007,1628.2
+Foods,Fish and shellfish,"1,000 mt",2007,2284.6
+Foods,Dairy,"1,000 mt",2007,359.6
+Foods,Vegetables,"1,000 mt",2007,7190.6
+Foods,Fruits,"1,000 mt",2007,9836.7
+Foods,Nuts,"1,000 mt",2007,352.5
+Foods,"Coffee, tea, and spices","1,000 mt",2007,1850.9
+Foods,Grains,"1,000 mt",2007,8739.6
+Foods,Vegetable oils,"1,000 mt",2007,3936.3
+Foods,Sugar and candy,"1,000 mt",2007,2951.2
+Foods,Cocoa and chocolate,"1,000 mt",2007,1129.2
+Foods,Other edible products,"1,000 mt",2007,1650.3
+Foods,Beverages,"1,000 litpf",2007,6280.7
+Foods,Live meat animals,"1,000 head",2006,10985.5
+Foods,Meats,"1,000 mt",2006,1627.4
+Foods,Fish and shellfish,"1,000 mt",2006,2313.5
+Foods,Dairy,"1,000 mt",2006,367.7
+Foods,Vegetables,"1,000 mt",2006,6606.3
+Foods,Fruits,"1,000 mt",2006,9029.8
+Foods,Nuts,"1,000 mt",2006,325.8
+Foods,"Coffee, tea, and spices","1,000 mt",2006,1825.5
+Foods,Grains,"1,000 mt",2006,7687.3
+Foods,Vegetable oils,"1,000 mt",2006,3580.2
+Foods,Sugar and candy,"1,000 mt",2006,3880.4
+Foods,Cocoa and chocolate,"1,000 mt",2006,1254.3
+Foods,Other edible products,"1,000 mt",2006,1622.1
+Foods,Beverages,"1,000 litpf",2006,6075.3
+Foods,Live meat animals,"1,000 head",2005,9951.9
+Foods,Meats,"1,000 mt",2005,1797.1
+Foods,Fish and shellfish,"1,000 mt",2005,2196.0
+Foods,Dairy,"1,000 mt",2005,375.8
+Foods,Vegetables,"1,000 mt",2005,6352.4
+Foods,Fruits,"1,000 mt",2005,8691.4
+Foods,Nuts,"1,000 mt",2005,326.5
+Foods,"Coffee, tea, and spices","1,000 mt",2005,1744.6
+Foods,Grains,"1,000 mt",2005,6541.5
+Foods,Vegetable oils,"1,000 mt",2005,2877.5
+Foods,Sugar and candy,"1,000 mt",2005,3093.9
+Foods,Cocoa and chocolate,"1,000 mt",2005,1306.3
+Foods,Other edible products,"1,000 mt",2005,1534.4
+Foods,Beverages,"1,000 litpf",2005,5472.9
+Foods,Live meat animals,"1,000 head",2004,9866.3
+Foods,Meats,"1,000 mt",2004,1839.2
+Foods,Fish and shellfish,"1,000 mt",2004,2116.7
+Foods,Dairy,"1,000 mt",2004,341.8
+Foods,Vegetables,"1,000 mt",2004,6222.8
+Foods,Fruits,"1,000 mt",2004,8360.4
+Foods,Nuts,"1,000 mt",2004,334.8
+Foods,"Coffee, tea, and spices","1,000 mt",2004,1757.1
+Foods,Grains,"1,000 mt",2004,6487.1
+Foods,Vegetable oils,"1,000 mt",2004,2763.3
+Foods,Sugar and candy,"1,000 mt",2004,2386.8
+Foods,Cocoa and chocolate,"1,000 mt",2004,1168.2
+Foods,Other edible products,"1,000 mt",2004,1468.5
+Foods,Beverages,"1,000 litpf",2004,5244.9
+Foods,Live meat animals,"1,000 head",2003,9223.2
+Foods,Meats,"1,000 mt",2003,1659.3
+Foods,Fish and shellfish,"1,000 mt",2003,2078.6
+Foods,Dairy,"1,000 mt",2003,335.1
+Foods,Vegetables,"1,000 mt",2003,5935.4
+Foods,Fruits,"1,000 mt",2003,8224.9
+Foods,Nuts,"1,000 mt",2003,309.9
+Foods,"Coffee, tea, and spices","1,000 mt",2003,1715.0
+Foods,Grains,"1,000 mt",2003,6063.1
+Foods,Vegetable oils,"1,000 mt",2003,2073.7
+Foods,Sugar and candy,"1,000 mt",2003,2372.5
+Foods,Cocoa and chocolate,"1,000 mt",2003,1046.3
+Foods,Other edible products,"1,000 mt",2003,1303.0
+Foods,Beverages,"1,000 litpf",2003,5095.6
+Foods,Live meat animals,"1,000 head",2002,8302.9
+Foods,Meats,"1,000 mt",2002,1700.0
+Foods,Fish and shellfish,"1,000 mt",2002,1898.3
+Foods,Dairy,"1,000 mt",2002,329.9
+Foods,Vegetables,"1,000 mt",2002,5561.8
+Foods,Fruits,"1,000 mt",2002,7944.2
+Foods,Nuts,"1,000 mt",2002,332.6
+Foods,"Coffee, tea, and spices","1,000 mt",2002,1635.5
+Foods,Grains,"1,000 mt",2002,6897.7
+Foods,Vegetable oils,"1,000 mt",2002,2386.0
+Foods,Sugar and candy,"1,000 mt",2002,2144.7
+Foods,Cocoa and chocolate,"1,000 mt",2002,916.2
+Foods,Other edible products,"1,000 mt",2002,1297.1
+Foods,Beverages,"1,000 litpf",2002,4441.3
+Foods,Live meat animals,"1,000 head",2001,7758.1
+Foods,Meats,"1,000 mt",2001,1634.0
+Foods,Fish and shellfish,"1,000 mt",2001,1755.2
+Foods,Dairy,"1,000 mt",2001,323.5
+Foods,Vegetables,"1,000 mt",2001,5120.8
+Foods,Fruits,"1,000 mt",2001,7492.6
+Foods,Nuts,"1,000 mt",2001,315.9
+Foods,"Coffee, tea, and spices","1,000 mt",2001,1599.8
+Foods,Grains,"1,000 mt",2001,7330.8
+Foods,Vegetable oils,"1,000 mt",2001,2482.7
+Foods,Sugar and candy,"1,000 mt",2001,2035.3
+Foods,Cocoa and chocolate,"1,000 mt",2001,990.9
+Foods,Other edible products,"1,000 mt",2001,1212.4
+Foods,Beverages,"1,000 litpf",2001,4162.3
+Foods,Live meat animals,"1,000 head",2000,6521.8
+Foods,Meats,"1,000 mt",2000,1578.1
+Foods,Fish and shellfish,"1,000 mt",2000,1710.9
+Foods,Dairy,"1,000 mt",2000,297.1
+Foods,Vegetables,"1,000 mt",2000,4742.2
+Foods,Fruits,"1,000 mt",2000,7639.5
+Foods,Nuts,"1,000 mt",2000,312.4
+Foods,"Coffee, tea, and spices","1,000 mt",2000,1725.2
+Foods,Grains,"1,000 mt",2000,6532.7
+Foods,Vegetable oils,"1,000 mt",2000,2494.4
+Foods,Sugar and candy,"1,000 mt",2000,2111.8
+Foods,Cocoa and chocolate,"1,000 mt",2000,998.8
+Foods,Other edible products,"1,000 mt",2000,1004.7
+Foods,Beverages,"1,000 litpf",2000,3898.2
+Foods,Live meat animals,"1,000 head",1999,6058.4
+Foods,Meats,"1,000 mt",1999,1439.6
+Foods,Fish and shellfish,"1,000 mt",1999,1677.8
+Foods,Dairy,"1,000 mt",1999,298.8
+Foods,Vegetables,"1,000 mt",1999,4781.1
+Foods,Fruits,"1,000 mt",1999,7835.3
+Foods,Nuts,"1,000 mt",1999,271.9
+Foods,"Coffee, tea, and spices","1,000 mt",1999,1650.7
+Foods,Grains,"1,000 mt",1999,6895.5
+Foods,Vegetable oils,"1,000 mt",1999,2135.2
+Foods,Sugar and candy,"1,000 mt",1999,2207.6
+Foods,Cocoa and chocolate,"1,000 mt",1999,923.7
+Foods,Other edible products,"1,000 mt",1999,958.2
+Foods,Beverages,"1,000 litpf",1999,3538.0

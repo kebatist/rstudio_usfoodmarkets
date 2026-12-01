@@ -1,0 +1,664 @@
+food_group,sub,unit,year,unit_price
+Imported food prices,Live meat animals,Dollars,2024,417.522493865309
+Imported food prices,Meats,Dollars per metric ton,2024,6490.73598546202
+Imported food prices,Fish and shellfish,Dollars per metric ton,2024,8671.08160055915
+Imported food prices,Dairy,Dollars per metric ton,2024,7013.6606612552
+Imported food prices,Vegetables,Dollars per metric ton,2024,1545.1098439897
+Imported food prices,Fruits,Dollars per metric ton,2024,1940.16258056158
+Imported food prices,Nuts,Dollars per metric ton,2024,4970.67954467058
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2024,5520.72087759011
+Imported food prices,Grains,Dollars per metric ton,2024,1630.30980145707
+Imported food prices,Vegetable oils,Dollars per metric ton,2024,1574.0439477531
+Imported food prices,Sugar and candy,Dollars per metric ton,2024,1446.50984891949
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2024,6382.87611668907
+Imported food prices,Beverages,Dollars per kiloliters,2024,1797.83896163346
+Import price inflation,Live meat animals,percent,2024,18.9984014113803
+Import price inflation,Meats,percent,2024,2.26742960978019
+Import price inflation,Fish and shellfish,percent,2024,-1.59702642095836
+Import price inflation,Dairy,percent,2024,-3.88328521039108
+Import price inflation,Vegetables,percent,2024,7.99699715578154
+Import price inflation,Fruits,percent,2024,6.76999086726404
+Import price inflation,Nuts,percent,2024,1.99755525988711
+Import price inflation,"Coffee, tea, and spices",percent,2024,4.28343855031376
+Import price inflation,Grains,percent,2024,9.19234518068289
+Import price inflation,Vegetable oils,percent,2024,-1.68467345534473
+Import price inflation,Sugar and candy,percent,2024,-4.60893097842519
+Import price inflation,Cocoa and chocolate,percent,2024,38.9056763642642
+Import price inflation,Beverages,percent,2024,-4.62310248198072
+Imported food prices,Live meat animals,Dollars,2023,350.863951879424
+Imported food prices,Meats,Dollars per metric ton,2023,6346.82616961098
+Imported food prices,Fish and shellfish,Dollars per metric ton,2023,8811.8085106383
+Imported food prices,Dairy,Dollars per metric ton,2023,7297.02495201535
+Imported food prices,Vegetables,Dollars per metric ton,2023,1430.69704221584
+Imported food prices,Fruits,Dollars per metric ton,2023,1817.1422183351
+Imported food prices,Nuts,Dollars per metric ton,2023,4873.33204409205
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2023,5293.95746279168
+Imported food prices,Grains,Dollars per metric ton,2023,1493.06235593654
+Imported food prices,Vegetable oils,Dollars per metric ton,2023,1601.01583656762
+Imported food prices,Sugar and candy,Dollars per metric ton,2023,1516.39966273187
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2023,4595.11539323325
+Imported food prices,Beverages,Dollars per kiloliters,2023,1884.98368936125
+Import price inflation,Live meat animals,percent,2023,13.7692586951502
+Import price inflation,Meats,percent,2023,-1.44785509917771
+Import price inflation,Fish and shellfish,percent,2023,-7.731882468893
+Import price inflation,Dairy,percent,2023,8.15700485027748
+Import price inflation,Vegetables,percent,2023,7.28014231235283
+Import price inflation,Fruits,percent,2023,1.5332278921196
+Import price inflation,Nuts,percent,2023,-8.99408442251478
+Import price inflation,"Coffee, tea, and spices",percent,2023,-1.55528834628711
+Import price inflation,Grains,percent,2023,-2.00739615117188
+Import price inflation,Vegetable oils,percent,2023,-10.5527603143126
+Import price inflation,Sugar and candy,percent,2023,7.31236926607476
+Import price inflation,Cocoa and chocolate,percent,2023,14.9519518100903
+Import price inflation,Beverages,percent,2023,-1.61627872660371
+Imported food prices,Live meat animals,Dollars,2022,308.399611550234
+Imported food prices,Meats,Dollars per metric ton,2022,6440.06903756188
+Imported food prices,Fish and shellfish,Dollars per metric ton,2022,9550.22032141006
+Imported food prices,Dairy,Dollars per metric ton,2022,6746.69658439292
+Imported food prices,Vegetables,Dollars per metric ton,2022,1333.60844922286
+Imported food prices,Fruits,Dollars per metric ton,2022,1789.70200796318
+Imported food prices,Nuts,Dollars per metric ton,2022,5354.96183206107
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2022,5377.59456436177
+Imported food prices,Grains,Dollars per metric ton,2022,1523.64800739439
+Imported food prices,Vegetable oils,Dollars per metric ton,2022,1789.89965726556
+Imported food prices,Sugar and candy,Dollars per metric ton,2022,1413.07071412434
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2022,3997.42268041237
+Imported food prices,Beverages,Dollars per kiloliters,2022,1915.95079446438
+Import price inflation,Live meat animals,percent,2022,13.2748914814139
+Import price inflation,Meats,percent,2022,1.39930393996025
+Import price inflation,Fish and shellfish,percent,2022,4.95053782444378
+Import price inflation,Dairy,percent,2022,4.83928813565061
+Import price inflation,Vegetables,percent,2022,5.72605057142571
+Import price inflation,Fruits,percent,2022,11.4031320181826
+Import price inflation,Nuts,percent,2022,0.156926907827495
+Import price inflation,"Coffee, tea, and spices",percent,2022,28.4046380112698
+Import price inflation,Grains,percent,2022,15.4484815379003
+Import price inflation,Vegetable oils,percent,2022,24.7376460722023
+Import price inflation,Sugar and candy,percent,2022,11.6796887729604
+Import price inflation,Cocoa and chocolate,percent,2022,8.73165647986292
+Import price inflation,Beverages,percent,2022,2.52173250348059
+Imported food prices,Live meat animals,Dollars,2021,272.257697638877
+Imported food prices,Meats,Dollars per metric ton,2021,6351.19649477587
+Imported food prices,Fish and shellfish,Dollars per metric ton,2021,9099.73452197568
+Imported food prices,Dairy,Dollars per metric ton,2021,6435.27508090615
+Imported food prices,Vegetables,Dollars per metric ton,2021,1261.38112793867
+Imported food prices,Fruits,Dollars per metric ton,2021,1606.50959765752
+Imported food prices,Nuts,Dollars per metric ton,2021,5346.57162253904
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2021,4188.00648298217
+Imported food prices,Grains,Dollars per metric ton,2021,1319.76444133151
+Imported food prices,Vegetable oils,Dollars per metric ton,2021,1434.93140493408
+Imported food prices,Sugar and candy,Dollars per metric ton,2021,1265.28890763391
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2021,3676.41109298532
+Imported food prices,Beverages,Dollars per kiloliters,2021,1868.82405093899
+Import price inflation,Live meat animals,percent,2021,-6.65684711049002
+Import price inflation,Meats,percent,2021,15.4023521945245
+Import price inflation,Fish and shellfish,percent,2021,16.6843104710343
+Import price inflation,Dairy,percent,2021,14.7732058387793
+Import price inflation,Vegetables,percent,2021,-0.645597625424343
+Import price inflation,Fruits,percent,2021,11.0339957825466
+Import price inflation,Nuts,percent,2021,-0.784870714368828
+Import price inflation,"Coffee, tea, and spices",percent,2021,13.1326761464092
+Import price inflation,Grains,percent,2021,14.3079122015459
+Import price inflation,Vegetable oils,percent,2021,33.4644306250152
+Import price inflation,Sugar and candy,percent,2021,20.3731005833525
+Import price inflation,Cocoa and chocolate,percent,2021,1.2965259284254
+Import price inflation,Beverages,percent,2021,4.17152570720302
+Imported food prices,Live meat animals,Dollars,2020,291.673989158206
+Imported food prices,Meats,Dollars per metric ton,2020,5503.52429911495
+Imported food prices,Fish and shellfish,Dollars per metric ton,2020,7798.59304583593
+Imported food prices,Dairy,Dollars per metric ton,2020,5606.94896851249
+Imported food prices,Vegetables,Dollars per metric ton,2020,1269.57749006747
+Imported food prices,Fruits,Dollars per metric ton,2020,1446.86281560449
+Imported food prices,Nuts,Dollars per metric ton,2020,5388.86726352666
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2020,3701.85398740353
+Imported food prices,Grains,Dollars per metric ton,2020,1154.56963206932
+Imported food prices,Vegetable oils,Dollars per metric ton,2020,1075.1414427157
+Imported food prices,Sugar and candy,Dollars per metric ton,2020,1051.13925079778
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2020,3629.35555715209
+Imported food prices,Beverages,Dollars per kiloliters,2020,1793.9874051492
+Import price inflation,Live meat animals,percent,2020,-7.5716213148268
+Import price inflation,Meats,percent,2020,2.19960780503359
+Import price inflation,Fish and shellfish,percent,2020,-5.23646225955636
+Import price inflation,Dairy,percent,2020,1.22121011664775
+Import price inflation,Vegetables,percent,2020,6.87672642028596
+Import price inflation,Fruits,percent,2020,-1.19035927391073
+Import price inflation,Nuts,percent,2020,-9.36280483198612
+Import price inflation,"Coffee, tea, and spices",percent,2020,4.19028007454863
+Import price inflation,Grains,percent,2020,4.0077955856135
+Import price inflation,Vegetable oils,percent,2020,4.79524306167909
+Import price inflation,Sugar and candy,percent,2020,-3.7435848771053
+Import price inflation,Cocoa and chocolate,percent,2020,1.64879163966133
+Import price inflation,Beverages,percent,2020,-5.03446387379501
+Imported food prices,Live meat animals,Dollars,2019,315.567570596145
+Imported food prices,Meats,Dollars per metric ton,2019,5385.07379560011
+Imported food prices,Fish and shellfish,Dollars per metric ton,2019,8229.52923855185
+Imported food prices,Dairy,Dollars per metric ton,2019,5539.30244664237
+Imported food prices,Vegetables,Dollars per metric ton,2019,1187.88957389557
+Imported food prices,Fruits,Dollars per metric ton,2019,1464.29316509241
+Imported food prices,Nuts,Dollars per metric ton,2019,5945.53621560921
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2019,3552.97440870188
+Imported food prices,Grains,Dollars per metric ton,2019,1110.07989888503
+Imported food prices,Vegetable oils,Dollars per metric ton,2019,1025.94489148988
+Imported food prices,Sugar and candy,Dollars per metric ton,2019,1092.01994428709
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2019,3570.485687639
+Imported food prices,Beverages,Dollars per kiloliters,2019,1889.09311559624
+Import price inflation,Live meat animals,percent,2019,10.8172888758003
+Import price inflation,Meats,percent,2019,6.00992721614175
+Import price inflation,Fish and shellfish,percent,2019,0.450947713813308
+Import price inflation,Dairy,percent,2019,0.27881287998327
+Import price inflation,Vegetables,percent,2019,3.25033826751531
+Import price inflation,Fruits,percent,2019,4.95491431135383
+Import price inflation,Nuts,percent,2019,-5.80352006281277
+Import price inflation,"Coffee, tea, and spices",percent,2019,-6.00147660609632
+Import price inflation,Grains,percent,2019,10.6249001127391
+Import price inflation,Vegetable oils,percent,2019,-7.91055116736434
+Import price inflation,Sugar and candy,percent,2019,-2.80631124446144
+Import price inflation,Cocoa and chocolate,percent,2019,4.01635617407244
+Import price inflation,Beverages,percent,2019,0.133174304165977
+Imported food prices,Live meat animals,Dollars,2018,284.763843076707
+Imported food prices,Meats,Dollars per metric ton,2018,5079.78256094883
+Imported food prices,Fish and shellfish,Dollars per metric ton,2018,8192.58496395469
+Imported food prices,Dairy,Dollars per metric ton,2018,5523.9010989011
+Imported food prices,Vegetables,Dollars per metric ton,2018,1150.49460740537
+Imported food prices,Fruits,Dollars per metric ton,2018,1395.16398512652
+Imported food prices,Nuts,Dollars per metric ton,2018,6311.84543156374
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2018,3779.81938483548
+Imported food prices,Grains,Dollars per metric ton,2018,1003.46296155181
+Imported food prices,Vegetable oils,Dollars per metric ton,2018,1114.07430980985
+Imported food prices,Sugar and candy,Dollars per metric ton,2018,1123.55026161599
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2018,3432.61946386946
+Imported food prices,Beverages,Dollars per kiloliters,2018,1886.5806749099
+Import price inflation,Live meat animals,percent,2018,4.01317554078663
+Import price inflation,Meats,percent,2018,5.7601205169601
+Import price inflation,Fish and shellfish,percent,2018,0.717986600971553
+Import price inflation,Dairy,percent,2018,10.9374906039566
+Import price inflation,Vegetables,percent,2018,0.51142227890376
+Import price inflation,Fruits,percent,2018,3.2132717886554
+Import price inflation,Nuts,percent,2018,4.20598779102174
+Import price inflation,"Coffee, tea, and spices",percent,2018,-5.10742735766578
+Import price inflation,Grains,percent,2018,8.45876315606897
+Import price inflation,Vegetable oils,percent,2018,-1.25173311589071
+Import price inflation,Sugar and candy,percent,2018,-2.03597113686997
+Import price inflation,Cocoa and chocolate,percent,2018,-0.431021737029294
+Import price inflation,Beverages,percent,2018,3.40594508506823
+Imported food prices,Live meat animals,Dollars,2017,273.776703380278
+Imported food prices,Meats,Dollars per metric ton,2017,4803.11722047841
+Imported food prices,Fish and shellfish,Dollars per metric ton,2017,8134.18262262568
+Imported food prices,Dairy,Dollars per metric ton,2017,4979.29155313351
+Imported food prices,Vegetables,Dollars per metric ton,2017,1144.64066005645
+Imported food prices,Fruits,Dollars per metric ton,2017,1351.72925046241
+Imported food prices,Nuts,Dollars per metric ton,2017,6057.08516886931
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2017,3983.2615763114
+Imported food prices,Grains,Dollars per metric ton,2017,925.202291038355
+Imported food prices,Vegetable oils,Dollars per metric ton,2017,1128.19631671847
+Imported food prices,Sugar and candy,Dollars per metric ton,2017,1146.90083151414
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2017,3447.47884707987
+Imported food prices,Beverages,Dollars per kiloliters,2017,1824.4412092147
+Import price inflation,Live meat animals,percent,2017,-4.49450064962462
+Import price inflation,Meats,percent,2017,2.06735960416659
+Import price inflation,Fish and shellfish,percent,2017,7.85570172540304
+Import price inflation,Dairy,percent,2017,2.36553910802315
+Import price inflation,Vegetables,percent,2017,-2.34802263428216
+Import price inflation,Fruits,percent,2017,4.33275613085394
+Import price inflation,Nuts,percent,2017,8.48479254862432
+Import price inflation,"Coffee, tea, and spices",percent,2017,7.15262633182561
+Import price inflation,Grains,percent,2017,-1.05622303142026
+Import price inflation,Vegetable oils,percent,2017,7.10989133931872
+Import price inflation,Sugar and candy,percent,2017,7.33402676650284
+Import price inflation,Cocoa and chocolate,percent,2017,-7.32627520584004
+Import price inflation,Beverages,percent,2017,1.29274837302255
+Imported food prices,Live meat animals,Dollars,2016,286.660669011205
+Imported food prices,Meats,Dollars per metric ton,2016,4705.83077597545
+Imported food prices,Fish and shellfish,Dollars per metric ton,2016,7541.72704131584
+Imported food prices,Dairy,Dollars per metric ton,2016,4864.22637590862
+Imported food prices,Vegetables,Dollars per metric ton,2016,1172.16332012371
+Imported food prices,Fruits,Dollars per metric ton,2016,1295.59430862448
+Imported food prices,Nuts,Dollars per metric ton,2016,5583.34954289049
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2016,3717.37185794794
+Imported food prices,Grains,Dollars per metric ton,2016,935.078808778605
+Imported food prices,Vegetable oils,Dollars per metric ton,2016,1053.30731140825
+Imported food prices,Sugar and candy,Dollars per metric ton,2016,1068.53424404652
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2016,3720.01757211891
+Imported food prices,Beverages,Dollars per kiloliters,2016,1801.15678419148
+Import price inflation,Live meat animals,percent,2016,-20.787566549012
+Import price inflation,Meats,percent,2016,-8.49917399876793
+Import price inflation,Fish and shellfish,percent,2016,1.6896401198942
+Import price inflation,Dairy,percent,2016,-8.82947236282183
+Import price inflation,Vegetables,percent,2016,1.59731562771614
+Import price inflation,Fruits,percent,2016,4.3381655185384
+Import price inflation,Nuts,percent,2016,2.35367409057002
+Import price inflation,"Coffee, tea, and spices",percent,2016,-5.89207627485892
+Import price inflation,Grains,percent,2016,1.5581526882887
+Import price inflation,Vegetable oils,percent,2016,0.45467923345014
+Import price inflation,Sugar and candy,percent,2016,2.06949488063874
+Import price inflation,Cocoa and chocolate,percent,2016,2.32210812707247
+Import price inflation,Beverages,percent,2016,-1.59280129519589
+Imported food prices,Live meat animals,Dollars,2015,361.888477000992
+Imported food prices,Meats,Dollars per metric ton,2015,5142.93802758905
+Imported food prices,Fish and shellfish,Dollars per metric ton,2015,7416.41629611825
+Imported food prices,Dairy,Dollars per metric ton,2015,5335.30571992111
+Imported food prices,Vegetables,Dollars per metric ton,2015,1153.73453804516
+Imported food prices,Fruits,Dollars per metric ton,2015,1241.72617199627
+Imported food prices,Nuts,Dollars per metric ton,2015,5454.95761876602
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2015,3950.11568718186
+Imported food prices,Grains,Dollars per metric ton,2015,920.732392256712
+Imported food prices,Vegetable oils,Dollars per metric ton,2015,1048.53981859862
+Imported food prices,Sugar and candy,Dollars per metric ton,2015,1046.8693367162
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2015,3635.59512231615
+Imported food prices,Beverages,Dollars per kiloliters,2015,1830.30998534414
+Import price inflation,Live meat animals,percent,2015,-13.0029050469529
+Import price inflation,Meats,percent,2015,-1.04490906279794
+Import price inflation,Fish and shellfish,percent,2015,-9.39127870202347
+Import price inflation,Dairy,percent,2015,-14.400208072187
+Import price inflation,Vegetables,percent,2015,1.51746876305258
+Import price inflation,Fruits,percent,2015,1.91331873123089
+Import price inflation,Nuts,percent,2015,9.23780836224087
+Import price inflation,"Coffee, tea, and spices",percent,2015,0.547360794367416
+Import price inflation,Grains,percent,2015,3.82431846519383
+Import price inflation,Vegetable oils,percent,2015,7.21100503403985
+Import price inflation,Sugar and candy,percent,2015,-1.37008637763498
+Import price inflation,Cocoa and chocolate,percent,2015,-0.359472091851324
+Import price inflation,Beverages,percent,2015,-1.42450998865982
+Imported food prices,Live meat animals,Dollars,2014,415.977656720958
+Imported food prices,Meats,Dollars per metric ton,2014,5197.24450645274
+Imported food prices,Fish and shellfish,Dollars per metric ton,2014,8185.10204081633
+Imported food prices,Dairy,Dollars per metric ton,2014,6232.84893545117
+Imported food prices,Vegetables,Dollars per metric ton,2014,1136.48867737043
+Imported food prices,Fruits,Dollars per metric ton,2014,1218.41402817133
+Imported food prices,Nuts,Dollars per metric ton,2014,4993.65348000846
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2014,3928.61200530203
+Imported food prices,Grains,Dollars per metric ton,2014,886.817660705742
+Imported food prices,Vegetable oils,Dollars per metric ton,2014,978.015100470059
+Imported food prices,Sugar and candy,Dollars per metric ton,2014,1061.41159235368
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2014,3648.71122086742
+Imported food prices,Beverages,Dollars per kiloliters,2014,1856.75971292009
+Import price inflation,Live meat animals,percent,2014,31.9478392173094
+Import price inflation,Meats,percent,2014,11.4678774757203
+Import price inflation,Fish and shellfish,percent,2014,9.46422796442679
+Import price inflation,Dairy,percent,2014,3.25719053818802
+Import price inflation,Vegetables,percent,2014,-4.41624208567393
+Import price inflation,Fruits,percent,2014,5.86253931193815
+Import price inflation,Nuts,percent,2014,6.30425216416376
+Import price inflation,"Coffee, tea, and spices",percent,2014,7.41253019788985
+Import price inflation,Grains,percent,2014,12.4276624088986
+Import price inflation,Vegetable oils,percent,2014,-7.95341645485354
+Import price inflation,Sugar and candy,percent,2014,-0.687603000168028
+Import price inflation,Cocoa and chocolate,percent,2014,14.3534241915599
+Import price inflation,Beverages,percent,2014,1.33383088845705
+Imported food prices,Live meat animals,Dollars,2013,315.259165431175
+Imported food prices,Meats,Dollars per metric ton,2013,4662.54908961085
+Imported food prices,Fish and shellfish,Dollars per metric ton,2013,7477.42179616549
+Imported food prices,Dairy,Dollars per metric ton,2013,6036.23718887262
+Imported food prices,Vegetables,Dollars per metric ton,2013,1188.99769392734
+Imported food prices,Fruits,Dollars per metric ton,2013,1150.93973381945
+Imported food prices,Nuts,Dollars per metric ton,2013,4697.51056834194
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2013,3657.49880210829
+Imported food prices,Grains,Dollars per metric ton,2013,788.78955739593
+Imported food prices,Vegetable oils,Dollars per metric ton,2013,1062.52189141856
+Imported food prices,Sugar and candy,Dollars per metric ton,2013,1068.76042107359
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2013,3190.73193187049
+Imported food prices,Beverages,Dollars per kiloliters,2013,1832.3196672234
+Import price inflation,Live meat animals,percent,2013,13.7608096134811
+Import price inflation,Meats,percent,2013,-0.211952969098405
+Import price inflation,Fish and shellfish,percent,2013,7.22897568935662
+Import price inflation,Dairy,percent,2013,5.99725820380357
+Import price inflation,Vegetables,percent,2013,3.62379185769513
+Import price inflation,Fruits,percent,2013,1.14463141672858
+Import price inflation,Nuts,percent,2013,3.64781270016332
+Import price inflation,"Coffee, tea, and spices",percent,2013,-15.379183541765
+Import price inflation,Grains,percent,2013,-7.91103631558615
+Import price inflation,Vegetable oils,percent,2013,-14.6578877058411
+Import price inflation,Sugar and candy,percent,2013,-8.94541283409989
+Import price inflation,Cocoa and chocolate,percent,2013,-3.60884294984106
+Import price inflation,Beverages,percent,2013,3.94924902511313
+Imported food prices,Live meat animals,Dollars,2012,277.124579635389
+Imported food prices,Meats,Dollars per metric ton,2012,4672.45249139608
+Imported food prices,Fish and shellfish,Dollars per metric ton,2012,6973.32204107559
+Imported food prices,Dairy,Dollars per metric ton,2012,5694.71068512602
+Imported food prices,Vegetables,Dollars per metric ton,2012,1147.41766597402
+Imported food prices,Fruits,Dollars per metric ton,2012,1137.91480348317
+Imported food prices,Nuts,Dollars per metric ton,2012,4532.18495013599
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2012,4322.22112145829
+Imported food prices,Grains,Dollars per metric ton,2012,856.551671163429
+Imported food prices,Vegetable oils,Dollars per metric ton,2012,1245.01475632129
+Imported food prices,Sugar and candy,Dollars per metric ton,2012,1173.75791197243
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2012,3310.19154610846
+Imported food prices,Beverages,Dollars per kiloliters,2012,1762.70601703022
+Import price inflation,Live meat animals,percent,2012,15.6551462094745
+Import price inflation,Meats,percent,2012,3.11512908886156
+Import price inflation,Fish and shellfish,percent,2012,-0.624420212481028
+Import price inflation,Dairy,percent,2012,-7.98839735835927
+Import price inflation,Vegetables,percent,2012,0.416914610963485
+Import price inflation,Fruits,percent,2012,-1.57747299557978
+Import price inflation,Nuts,percent,2012,-13.0147414035728
+Import price inflation,"Coffee, tea, and spices",percent,2012,-10.3596661135629
+Import price inflation,Grains,percent,2012,-9.52374290648187
+Import price inflation,Vegetable oils,percent,2012,-4.25314245011882
+Import price inflation,Sugar and candy,percent,2012,2.8013026635601
+Import price inflation,Cocoa and chocolate,percent,2012,-7.149714120288
+Import price inflation,Beverages,percent,2012,1.14358391953858
+Imported food prices,Live meat animals,Dollars,2011,239.612839305448
+Imported food prices,Meats,Dollars per metric ton,2011,4531.29674828754
+Imported food prices,Fish and shellfish,Dollars per metric ton,2011,7017.13847203274
+Imported food prices,Dairy,Dollars per metric ton,2011,6189.12237330037
+Imported food prices,Vegetables,Dollars per metric ton,2011,1142.65377543152
+Imported food prices,Fruits,Dollars per metric ton,2011,1156.15280171791
+Imported food prices,Nuts,Dollars per metric ton,2011,5210.29082774049
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2011,4821.73697270471
+Imported food prices,Grains,Dollars per metric ton,2011,946.71430790741
+Imported food prices,Vegetable oils,Dollars per metric ton,2011,1300.31918350184
+Imported food prices,Sugar and candy,Dollars per metric ton,2011,1141.77338376131
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2011,3565.08492649859
+Imported food prices,Beverages,Dollars per kiloliters,2011,1742.77591194759
+Import price inflation,Live meat animals,percent,2011,-4.52731946845106
+Import price inflation,Meats,percent,2011,22.1485414182231
+Import price inflation,Fish and shellfish,percent,2011,13.2084998760096
+Import price inflation,Dairy,percent,2011,12.4626749542704
+Import price inflation,Vegetables,percent,2011,6.27519659511302
+Import price inflation,Fruits,percent,2011,8.94129750356836
+Import price inflation,Nuts,percent,2011,27.5036621114301
+Import price inflation,"Coffee, tea, and spices",percent,2011,45.8142516917215
+Import price inflation,Grains,percent,2011,13.9911120004712
+Import price inflation,Vegetable oils,percent,2011,32.0094259409795
+Import price inflation,Sugar and candy,percent,2011,11.3262087405163
+Import price inflation,Cocoa and chocolate,percent,2011,1.43626114439206
+Import price inflation,Beverages,percent,2011,5.24022302418379
+Imported food prices,Live meat animals,Dollars,2010,250.975292587776
+Imported food prices,Meats,Dollars per metric ton,2010,3709.66095515859
+Imported food prices,Fish and shellfish,Dollars per metric ton,2010,6198.42015371477
+Imported food prices,Dairy,Dollars per metric ton,2010,5503.26797385621
+Imported food prices,Vegetables,Dollars per metric ton,2010,1075.18387360392
+Imported food prices,Fruits,Dollars per metric ton,2010,1061.26219185157
+Imported food prices,Nuts,Dollars per metric ton,2010,4086.38523902712
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2010,3306.76659980999
+Imported food prices,Grains,Dollars per metric ton,2010,830.515898382934
+Imported food prices,Vegetable oils,Dollars per metric ton,2010,985.019951592857
+Imported food prices,Sugar and candy,Dollars per metric ton,2010,1025.61058773015
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2010,3514.60600605515
+Imported food prices,Beverages,Dollars per kiloliters,2010,1655.99792728215
+Import price inflation,Live meat animals,percent,2010,26.5867528304399
+Import price inflation,Meats,percent,2010,16.2581892106897
+Import price inflation,Fish and shellfish,percent,2010,7.67525959970584
+Import price inflation,Dairy,percent,2010,16.132210235949
+Import price inflation,Vegetables,percent,2010,4.62239945033465
+Import price inflation,Fruits,percent,2010,3.36453363445282
+Import price inflation,Nuts,percent,2010,13.8037350460498
+Import price inflation,"Coffee, tea, and spices",percent,2010,16.819477771711
+Import price inflation,Grains,percent,2010,6.52954075345774
+Import price inflation,Vegetable oils,percent,2010,7.9787216294701
+Import price inflation,Sugar and candy,percent,2010,13.5249743321458
+Import price inflation,Cocoa and chocolate,percent,2010,18.2319850262037
+Import price inflation,Beverages,percent,2010,2.73056098498377
+Imported food prices,Live meat animals,Dollars,2009,198.263473053892
+Imported food prices,Meats,Dollars per metric ton,2009,3190.88141690881
+Imported food prices,Fish and shellfish,Dollars per metric ton,2009,5756.58714616343
+Imported food prices,Dairy,Dollars per metric ton,2009,4738.79551820728
+Imported food prices,Vegetables,Dollars per metric ton,2009,1027.68038130718
+Imported food prices,Fruits,Dollars per metric ton,2009,1026.71792203379
+Imported food prices,Nuts,Dollars per metric ton,2009,3590.73033707865
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2009,2830.66374108612
+Imported food prices,Grains,Dollars per metric ton,2009,779.610887748972
+Imported food prices,Vegetable oils,Dollars per metric ton,2009,912.235241099594
+Imported food prices,Sugar and candy,Dollars per metric ton,2009,903.42287568326
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2009,2972.63553959295
+Imported food prices,Beverages,Dollars per kiloliters,2009,1611.98178166691
+Import price inflation,Live meat animals,percent,2009,1.11402133960107
+Import price inflation,Meats,percent,2009,-10.9923310837365
+Import price inflation,Fish and shellfish,percent,2009,-6.88165818195666
+Import price inflation,Dairy,percent,2009,-10.1303883298117
+Import price inflation,Vegetables,percent,2009,-3.22202421534946
+Import price inflation,Fruits,percent,2009,0.306655095067747
+Import price inflation,Nuts,percent,2009,-9.77316381102435
+Import price inflation,"Coffee, tea, and spices",percent,2009,-4.54726751809825
+Import price inflation,Grains,percent,2009,-1.23815995713119
+Import price inflation,Vegetable oils,percent,2009,-22.6145420977442
+Import price inflation,Sugar and candy,percent,2009,9.56263718504198
+Import price inflation,Cocoa and chocolate,percent,2009,0.376461972614004
+Import price inflation,Beverages,percent,2009,-4.2785838407094
+Imported food prices,Live meat animals,Dollars,2008,196.079109926808
+Imported food prices,Meats,Dollars per metric ton,2008,3584.9511123707
+Imported food prices,Fish and shellfish,Dollars per metric ton,2008,6182.01208674013
+Imported food prices,Dairy,Dollars per metric ton,2008,5272.9676140119
+Imported food prices,Vegetables,Dollars per metric ton,2008,1061.89489186462
+Imported food prices,Fruits,Dollars per metric ton,2008,1023.5790646799001
+Imported food prices,Nuts,Dollars per metric ton,2008,3979.67000589275
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2008,2965.51357670439
+Imported food prices,Grains,Dollars per metric ton,2008,789.384733425959
+Imported food prices,Vegetable oils,Dollars per metric ton,2008,1178.81998223984
+Imported food prices,Sugar and candy,Dollars per metric ton,2008,824.572042892191
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2008,2961.48666846216
+Imported food prices,Beverages,Dollars per kiloliters,2008,1684.03461455731
+Import price inflation,Live meat animals,percent,2008,-5.90399900556458
+Import price inflation,Meats,percent,2008,8.74943922871348
+Import price inflation,Fish and shellfish,percent,2008,5.12724467692756
+Import price inflation,Dairy,percent,2008,26.3432272120654
+Import price inflation,Vegetables,percent,2008,5.37324440668662
+Import price inflation,Fruits,percent,2008,8.76197877976558
+Import price inflation,Nuts,percent,2008,18.7433280072114
+Import price inflation,"Coffee, tea, and spices",percent,2008,14.5614685073085
+Import price inflation,Grains,percent,2008,17.779032287657
+Import price inflation,Vegetable oils,percent,2008,31.453839941378
+Import price inflation,Sugar and candy,percent,2008,-6.67036078148986
+Import price inflation,Cocoa and chocolate,percent,2008,25.6428744374613
+Import price inflation,Beverages,percent,2008,2.99047891536429
+Imported food prices,Live meat animals,Dollars,2007,208.381979950884
+Imported food prices,Meats,Dollars per metric ton,2007,3296.5237685788
+Imported food prices,Fish and shellfish,Dollars per metric ton,2007,5880.50424581984
+Imported food prices,Dairy,Dollars per metric ton,2007,4173.52614015573
+Imported food prices,Vegetables,Dollars per metric ton,2007,1007.7462242372
+Imported food prices,Fruits,Dollars per metric ton,2007,941.118464525705
+Imported food prices,Nuts,Dollars per metric ton,2007,3351.48936170213
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2007,2588.57852936409
+Imported food prices,Grains,Dollars per metric ton,2007,670.225181930523
+Imported food prices,Vegetable oils,Dollars per metric ton,2007,896.755836699439
+Imported food prices,Sugar and candy,Dollars per metric ton,2007,883.50501490919
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2007,2357.06695005313
+Imported food prices,Beverages,Dollars per kiloliters,2007,1635.1362109319
+Import price inflation,Live meat animals,percent,2007,5.39503870858347
+Import price inflation,Meats,percent,2007,2.31067932308218
+Import price inflation,Fish and shellfish,percent,2007,3.75408259957593
+Import price inflation,Dairy,percent,2007,9.17020429218617
+Import price inflation,Vegetables,percent,2007,0.702978084680162
+Import price inflation,Fruits,percent,2007,9.82451971431793
+Import price inflation,Nuts,percent,2007,-0.68080461683163
+Import price inflation,"Coffee, tea, and spices",percent,2007,12.6475030478474
+Import price inflation,Grains,percent,2007,6.00189365403785
+Import price inflation,Vegetable oils,percent,2007,13.5317814120489
+Import price inflation,Sugar and candy,percent,2007,12.1916637166575
+Import price inflation,Cocoa and chocolate,percent,2007,11.1788912248664
+Import price inflation,Beverages,percent,2007,4.45347222277283
+Imported food prices,Live meat animals,Dollars,2006,197.715169996814
+Imported food prices,Meats,Dollars per metric ton,2006,3222.07201671378
+Imported food prices,Fish and shellfish,Dollars per metric ton,2006,5667.73287227145
+Imported food prices,Dairy,Dollars per metric ton,2006,3822.95349469676
+Imported food prices,Vegetables,Dollars per metric ton,2006,1000.71144210829
+Imported food prices,Fruits,Dollars per metric ton,2006,856.929278610822
+Imported food prices,Nuts,Dollars per metric ton,2006,3374.46286065071
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2006,2297.94576828266
+Imported food prices,Grains,Dollars per metric ton,2006,632.276612074461
+Imported food prices,Vegetable oils,Dollars per metric ton,2006,789.8720741858
+Imported food prices,Sugar and candy,Dollars per metric ton,2006,787.496134419132
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2006,2120.06696962449
+Imported food prices,Beverages,Dollars per kiloliters,2006,1565.42063766398
+Import price inflation,Live meat animals,percent,2006,17.6819138930199
+Import price inflation,Meats,percent,2006,0.669094059985882
+Import price inflation,Fish and shellfish,percent,2006,5.11935091897184
+Import price inflation,Dairy,percent,2006,3.47637016040364
+Import price inflation,Vegetables,percent,2006,5.32024528395082
+Import price inflation,Fruits,percent,2006,7.39139088601931
+Import price inflation,Nuts,percent,2006,-1.79497958797973
+Import price inflation,"Coffee, tea, and spices",percent,2006,6.31686080794347
+Import price inflation,Grains,percent,2006,-1.41964300969865
+Import price inflation,Vegetable oils,percent,2006,-4.42953101212518
+Import price inflation,Sugar and candy,percent,2006,-2.5815957505257
+Import price inflation,Cocoa and chocolate,percent,2006,0.685068073164895
+Import price inflation,Beverages,percent,2006,4.40270783772091
+Imported food prices,Live meat animals,Dollars,2005,168.008119052643
+Imported food prices,Meats,Dollars per metric ton,2005,3200.65661343275
+Imported food prices,Fish and shellfish,Dollars per metric ton,2005,5391.71220400729
+Imported food prices,Dairy,Dollars per metric ton,2005,3694.51836083023
+Imported food prices,Vegetables,Dollars per metric ton,2005,950.160569233676
+Imported food prices,Fruits,Dollars per metric ton,2005,797.94969740203
+Imported food prices,Nuts,Dollars per metric ton,2005,3436.14088820827
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2005,2161.41235813367
+Imported food prices,Grains,Dollars per metric ton,2005,641.381946036842
+Imported food prices,Vegetable oils,Dollars per metric ton,2005,826.481320590791
+Imported food prices,Sugar and candy,Dollars per metric ton,2005,808.364846956915
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2005,2105.64188930567
+Imported food prices,Beverages,Dollars per kiloliters,2005,1499.40616492171
+Import price inflation,Live meat animals,percent,2005,46.1358110737101
+Import price inflation,Meats,percent,2005,2.94041520373382
+Import price inflation,Fish and shellfish,percent,2005,2.75822931329267
+Import price inflation,Dairy,percent,2005,-2.28380594817207
+Import price inflation,Vegetables,percent,2005,3.2869104765013
+Import price inflation,Fruits,percent,2005,11.8555800566712
+Import price inflation,Nuts,percent,2005,6.67840962278643
+Import price inflation,"Coffee, tea, and spices",percent,2005,20.7842017134711
+Import price inflation,Grains,percent,2005,4.98356939179444
+Import price inflation,Vegetable oils,percent,2005,1.43980781684869
+Import price inflation,Sugar and candy,percent,2005,-8.753595804362
+Import price inflation,Cocoa and chocolate,percent,2005,-0.989741785264587
+Import price inflation,Beverages,percent,2005,6.95420030733249
+Imported food prices,Live meat animals,Dollars,2004,114.967110264233
+Imported food prices,Meats,Dollars per metric ton,2004,3109.23227490213
+Imported food prices,Fish and shellfish,Dollars per metric ton,2004,5246.98823640573
+Imported food prices,Dairy,Dollars per metric ton,2004,3780.86600351082
+Imported food prices,Vegetables,Dollars per metric ton,2004,919.923507102912
+Imported food prices,Fruits,Dollars per metric ton,2004,713.374958135974
+Imported food prices,Nuts,Dollars per metric ton,2004,3221.027479092
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2004,1789.48267030903
+Imported food prices,Grains,Dollars per metric ton,2004,610.935549012656
+Imported food prices,Vegetable oils,Dollars per metric ton,2004,814.75047949915
+Imported food prices,Sugar and candy,Dollars per metric ton,2004,885.914194737724
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2004,2126.69063516521
+Imported food prices,Beverages,Dollars per kiloliters,2004,1401.9142405003
+Import price inflation,Live meat animals,percent,2004,-16.9448851422361
+Import price inflation,Meats,percent,2004,16.5435328848176
+Import price inflation,Fish and shellfish,percent,2004,0.42808633774659
+Import price inflation,Dairy,percent,2004,14.1104384199295
+Import price inflation,Vegetables,percent,2004,7.52277395204155
+Import price inflation,Fruits,percent,2004,5.49340500858657
+Import price inflation,Nuts,percent,2004,28.6998988873916
+Import price inflation,"Coffee, tea, and spices",percent,2004,6.86175631393816
+Import price inflation,Grains,percent,2004,3.94150257369121
+Import price inflation,Vegetable oils,percent,2004,11.5286863381997
+Import price inflation,Sugar and candy,percent,2004,-1.6917012621492
+Import price inflation,Cocoa and chocolate,percent,2004,-8.77515531430957
+Import price inflation,Beverages,percent,2004,2.89360340924002
+Imported food prices,Live meat animals,Dollars,2003,138.422673258739
+Imported food prices,Meats,Dollars per metric ton,2003,2667.87199421443
+Imported food prices,Fish and shellfish,Dollars per metric ton,2003,5224.62234196094
+Imported food prices,Dairy,Dollars per metric ton,2003,3313.33930170098
+Imported food prices,Vegetables,Dollars per metric ton,2003,855.561545978367
+Imported food prices,Fruits,Dollars per metric ton,2003,676.227066590475
+Imported food prices,Nuts,Dollars per metric ton,2003,2502.7428202646
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2003,1674.57725947522
+Imported food prices,Grains,Dollars per metric ton,2003,587.768633207435
+Imported food prices,Vegetable oils,Dollars per metric ton,2003,730.52997058398
+Imported food prices,Sugar and candy,Dollars per metric ton,2003,901.159114857745
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2003,2331.26254420338
+Imported food prices,Beverages,Dollars per kiloliters,2003,1362.48920637413
+Import price inflation,Live meat animals,percent,2003,-33.3308420558047
+Import price inflation,Meats,percent,2003,5.88029392236554
+Import price inflation,Fish and shellfish,percent,2003,-0.455666378163421
+Import price inflation,Dairy,percent,2003,8.35355230285039
+Import price inflation,Vegetables,percent,2003,8.48217687448668
+Import price inflation,Fruits,percent,2003,5.86219726496775
+Import price inflation,Nuts,percent,2003,18.8311580328346
+Import price inflation,"Coffee, tea, and spices",percent,2003,11.5589045976261
+Import price inflation,Grains,percent,2003,22.6183069584722
+Import price inflation,Vegetable oils,percent,2003,33.2297263481905
+Import price inflation,Sugar and candy,percent,2003,3.88153472912689
+Import price inflation,Cocoa and chocolate,percent,2003,21.296083991092
+Import price inflation,Beverages,percent,2003,-1.27382715368137
+Imported food prices,Live meat animals,Dollars,2002,207.626251068904
+Imported food prices,Meats,Dollars per metric ton,2002,2519.70588235294
+Imported food prices,Fish and shellfish,Dollars per metric ton,2002,5248.53816572723
+Imported food prices,Dairy,Dollars per metric ton,2002,3057.89633222189
+Imported food prices,Vegetables,Dollars per metric ton,2002,788.665539933115
+Imported food prices,Fruits,Dollars per metric ton,2002,638.780493945268
+Imported food prices,Nuts,Dollars per metric ton,2002,2106.13349368611
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2002,1501.07000917151
+Imported food prices,Grains,Dollars per metric ton,2002,479.34818852661
+Imported food prices,Vegetable oils,Dollars per metric ton,2002,548.323554065381
+Imported food prices,Sugar and candy,Dollars per metric ton,2002,867.48729426027
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2002,1921.96027068326
+Imported food prices,Beverages,Dollars per kiloliters,2002,1380.06889874586
+Import price inflation,Live meat animals,percent,2002,-9.05684177858732
+Import price inflation,Meats,percent,2002,-3.26583779510584
+Import price inflation,Fish and shellfish,percent,2002,-4.66782374049824
+Import price inflation,Dairy,percent,2002,-0.659824917274548
+Import price inflation,Vegetables,percent,2002,-2.73359271478299
+Import price inflation,Fruits,percent,2002,2.31794961058464
+Import price inflation,Nuts,percent,2002,-0.727011242100625
+Import price inflation,"Coffee, tea, and spices",percent,2002,0.029649713524291
+Import price inflation,Grains,percent,2002,18.5402003930264
+Import price inflation,Vegetable oils,percent,2002,15.0154518146437
+Import price inflation,Sugar and candy,percent,2002,9.90332337428737
+Import price inflation,Cocoa and chocolate,percent,2002,23.9970331545048
+Import price inflation,Beverages,percent,2002,6.49352571838903
+Imported food prices,Live meat animals,Dollars,2001,228.303321689589
+Imported food prices,Meats,Dollars per metric ton,2001,2604.77356181151
+Imported food prices,Fish and shellfish,Dollars per metric ton,2001,5505.52643573382
+Imported food prices,Dairy,Dollars per metric ton,2001,3078.20710973725
+Imported food prices,Vegetables,Dollars per metric ton,2001,810.83033900953
+Imported food prices,Fruits,Dollars per metric ton,2001,624.309318527614
+Imported food prices,Nuts,Dollars per metric ton,2001,2121.55745489079
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2001,1500.62507813477
+Imported food prices,Grains,Dollars per metric ton,2001,404.376057183391
+Imported food prices,Vegetable oils,Dollars per metric ton,2001,476.739034116083
+Imported food prices,Sugar and candy,Dollars per metric ton,2001,789.318527981133
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2001,1550.00504591785
+Imported food prices,Beverages,Dollars per kiloliters,2001,1295.91812219206
+Import price inflation,Live meat animals,percent,2001,4.92942941474004
+Import price inflation,Meats,percent,2001,7.3906826003798
+Import price inflation,Fish and shellfish,percent,2001,-4.65996094154748
+Import price inflation,Dairy,percent,2001,-0.841880916953629
+Import price inflation,Vegetables,percent,2001,2.06295146920932
+Import price inflation,Fruits,percent,2001,2.62536125342571
+Import price inflation,Nuts,percent,2001,-18.0444480143586
+Import price inflation,"Coffee, tea, and spices",percent,2001,-24.781266058513
+Import price inflation,Grains,percent,2001,-2.6077470593594
+Import price inflation,Vegetable oils,percent,2001,-13.2430257022574
+Import price inflation,Sugar and candy,percent,2001,6.78985632587333
+Import price inflation,Cocoa and chocolate,percent,2001,10.2274859282841
+Import price inflation,Beverages,percent,2001,-1.04119524517467
+Imported food prices,Live meat animals,Dollars,2000,217.577969272287
+Imported food prices,Meats,Dollars per metric ton,2000,2425.51169127432
+Imported food prices,Fish and shellfish,Dollars per metric ton,2000,5774.62154421649
+Imported food prices,Dairy,Dollars per metric ton,2000,3104.34197239986
+Imported food prices,Vegetables,Dollars per metric ton,2000,794.441398507022
+Imported food prices,Fruits,Dollars per metric ton,2000,608.338242031547
+Imported food prices,Nuts,Dollars per metric ton,2000,2588.66837387964
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,2000,1995.01507071644
+Imported food prices,Grains,Dollars per metric ton,2000,415.203514626418
+Imported food prices,Vegetable oils,Dollars per metric ton,2000,549.510904425914
+Imported food prices,Sugar and candy,Dollars per metric ton,2000,739.132493607349
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,2000,1406.18742490989
+Imported food prices,Beverages,Dollars per kiloliters,2000,1309.5531270843
+Import price inflation,Live meat animals,percent,2000,10.7988878741886
+Import price inflation,Meats,percent,2000,7.09298054772296
+Import price inflation,Fish and shellfish,percent,2000,9.35529049060289
+Import price inflation,Dairy,percent,2000,-0.292660286673145
+Import price inflation,Vegetables,percent,2000,4.70569440957999
+Import price inflation,Fruits,percent,2000,-0.567147969422853
+Import price inflation,Nuts,percent,2000,-11.341613445286
+Import price inflation,"Coffee, tea, and spices",percent,2000,-8.61693877871006
+Import price inflation,Grains,percent,2000,8.65411138923965
+Import price inflation,Vegetable oils,percent,2000,-13.973481697323
+Import price inflation,Sugar and candy,percent,2000,2.39779685519822
+Import price inflation,Cocoa and chocolate,percent,2000,-14.6866782010333
+Import price inflation,Beverages,percent,2000,-1.799475135664
+Imported food prices,Live meat animals,Dollars,1999,196.371979400502
+Imported food prices,Meats,Dollars per metric ton,1999,2264.86524034454
+Imported food prices,Fish and shellfish,Dollars per metric ton,1999,5280.60555489331
+Imported food prices,Dairy,Dollars per metric ton,1999,3113.45381526104
+Imported food prices,Vegetables,Dollars per metric ton,1999,758.737529020518
+Imported food prices,Fruits,Dollars per metric ton,1999,611.808099243169
+Imported food prices,Nuts,Dollars per metric ton,1999,2919.82346450901
+Imported food prices,"Coffee, tea, and spices",Dollars per metric ton,1999,2183.1344278185
+Imported food prices,Grains,Dollars per metric ton,1999,382.133275324487
+Imported food prices,Vegetable oils,Dollars per metric ton,1999,638.769201948295
+Imported food prices,Sugar and candy,Dollars per metric ton,1999,721.824605906867
+Imported food prices,Cocoa and chocolate,Dollars per metric ton,1999,1648.26242286457
+Imported food prices,Beverages,Dollars per kiloliters,1999,1333.55002826456
